@@ -1,5 +1,16 @@
 [
     {
+        "id": "grts-godot",
+        "title": "GRTS Godot",
+        "startDate": "2026-12-01",
+        "endDate": "",
+        "status": "Active",
+        "category": ["Game Dev"],
+        "tool": ["Godot", "C++"],
+        "description": "A GRTS extension of the Godot Engine",
+        "tag": []
+    },
+    {
         "id": "under-sky",
         "title": "Under Sky",
         "startDate": "2026-11-19",
